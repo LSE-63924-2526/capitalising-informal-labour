@@ -53,7 +53,7 @@ suppressPackageStartupMessages({
 INF       <- "data/Censos/informalidad_2022_radiocensal.csv"
 PADRON_1  <- "data/Potenciar_Trabajo/NOMINA PT PARTE 1 SIN DUPLICADOS.xlsx"
 PADRON_2  <- "data/Potenciar_Trabajo/NOMINA PT PARTE 2 SIN DUPLICADOS.xlsx"
-COOPS_RDS <- "data/inaes/cooperativas_deep_geo_final.rds"
+COOPS_RDS <- "data/cooperativas_deep_geo_final.rds"
 FDT_RDS   <- "data/Electoral_data/fdt_2019.rds"
 NBI_RDS   <- "data/Censos/radios_nbi_2022.rds"
 POB_SHP   <- "data/Censos/Censo_2022_poblaciones/Censo 2022 - Radios - Todos.shp"

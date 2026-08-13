@@ -45,7 +45,7 @@ from pipeline_abbate_v2 import cargar_modelo, procesar_escena, RES_PAN_PNEO
 # Configuration
 # =========================================================================
 MODEL_DIR    = r"data/Abbate/EfficientNetV2S_Trained_Model_Weights"
-RENABAP_PATH = r"data/RENABAP/renabap_gba_valid.gpkg"
+RENABAP_PATH = r"data/renabap_gba_valid.gpkg"
 OUT_DIR      = r"outputs/medium_run"
 PANEL_NAME   = "panel_amba_v2.csv"
 

@@ -64,13 +64,13 @@ suppressPackageStartupMessages({
 sf_use_s2(FALSE)
 
 # ---- Paths as used in the original working tree -----------------------------
-CP_CSV       <- "data/Georef_files/Codigos postales (4 digitos) (2018).csv"
+CP_CSV       <- "data/Codigos postales (4 digitos) (2018).csv"
 RADIOS_NBI   <- "data/Censos/radios_nbi_2022.rds"
 INFORMAL     <- "data/Censos/informalidad_2022_radiocensal.csv"
 PADRON_1     <- "data/Potenciar_Trabajo/NOMINA PT PARTE 1 SIN DUPLICADOS.xlsx"
 PADRON_2     <- "data/Potenciar_Trabajo/NOMINA PT PARTE 2 SIN DUPLICADOS.xlsx"
 COOPS        <- "data/inaes/cooperativas_geo.rds"
-RENABAP      <- "data/RENABAP/renabap.rds"
+RENABAP      <- "data/renabap.rds"
 
 OUT_PANEL    <- "data/postcode_honest_panel.rds"
 OUT_SAT      <- "data/renabap_honest_saturation.rds"

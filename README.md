@@ -22,6 +22,7 @@ predicted per settlement and then averaged to the postcode.
 | `panel_amba_v2.csv` | Outcome extended to 2023 and 2024 from own inference, one row per settlement and scene. `z_log` holds raw log income, not a z-score, despite its name. |
 | `rq1_regresion_asignacion.rds` | District-level frame: 134 partidos of Buenos Aires Province, with beneficiaries, cooperative density, unsatisfied basic needs, population and 2019 electoral results. |
 | `renabap_gba_valid.rds` / `.gpkg` | Settlement polygons, same layer in both formats. The GeoPackage is read by the Python pipeline, the RDS by the R scripts written against it. |
+| `renabap.rds` | National RENABAP settlement polygons, the source layer from which the GBA subset is built. Published by the Secretaría de Integración Socio Urbana. |
 
 ### A worked example
 

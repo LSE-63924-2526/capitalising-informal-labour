@@ -28,7 +28,7 @@ sf_use_s2(FALSE)
 POLY   <- "data/renabap_gba_valid.gpkg"
 PANEL2 <- "data/panel_amba_v2.csv"
 SAT    <- "data/renabap_honest_saturation.rds"
-CP_CSV <- "data/Georef_files/Codigos postales (4 digitos) (2018).csv"
+CP_CSV <- "data/Codigos postales (4 digitos) (2018).csv"
 OUT_FIG <- "outputs/figures"
 
 COL_DARK <- "#1B3A5C"; DPI <- 300
