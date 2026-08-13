@@ -1,0 +1,64 @@
+# ---- CONAE: el EULA prohibe almacenamiento en nube de imagenes crudas ----
+*.tif
+*.tiff
+*.jp2
+*.SAFE/
+PN196*
+PN197*
+
+# ---- Datos de terceros que no se redistribuyen ----
+data/Replication_data/
+data/Censos/
+data/Potenciar_Trabajo/
+# Limites de codigos postales: Mapa Poblaciones (CONICET), no se redistribuye
+*digitos*2018*.csv
+codigos_postales*
+
+# ---- Nomina individual de PT: excepcion de datos personales, Ley 27.275 ----
+pt_nomina.rds
+*nomina*
+*NOMINA*
+*_individual.csv
+*_individual.rds
+
+# ---- Pesos del modelo: exceden el limite de GitHub ----
+*.h5
+*.keras
+effnet_v2S_*
+
+# ---- Intermedios reconstruibles ----
+checkpoints/
+*.parquet
+*.geoparquet
+
+# ---- Backups y versiones superadas ----
+*_backup.rds
+*PRErealdose*
+*_rebuilt.rds
+*_v3.rds
+*_v4.rds
+*_v5.rds
+# Ojo: NO se ignora *_v2.rds. postcode_honest_panel_v2.rds es un archivo vigente,
+# no una version superada.
+
+# ---- R ----
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+renv/library/
+renv/staging/
+*_cache/
+*_files/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.env
+venv/
+
+# ---- Sistema ----
+Thumbs.db
+desktop.ini
+.DS_Store
